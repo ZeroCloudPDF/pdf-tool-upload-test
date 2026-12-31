@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-31",
+  "browser": "Claude desktop app browser on Windows, Chromium 156",
+  "test_file": "upload-test-dummy.pdf",
+  "test_file_bytes": 151751,
+  "tool": "ihatepdf.cv, Compress PDF",
+  "page": "https://www.ihatepdf.cv/compress-pdf",
+  "largest_body_bytes": 3643,
+  "file_sent": false,
+  "compress_finished": true,
+  "requests_with_method_post": [
+    {
+      "via": "xhr",
+      "method": "POST",
+      "url": "https://t.clarity.ms/collect",
+      "bytes": 1828
+    },
+    {
+      "via": "xhr",
+      "method": "POST",
+      "url": "https://t.clarity.ms/collect",
+      "bytes": 207
+    },
+    {
+      "via": "xhr",
+      "method": "POST",
+      "url": "https://t.clarity.ms/collect",
+      "bytes": 3643
+    }
+  ],
+  "notes": [
+    "The work is done in compress-worker.js, which the recorder cannot watch. We searched that file for fetch, XMLHttpRequest, sendBeacon and WebSocket and found none. The other scripts it loads were not searched.",
+    "Result shown by the tool: 148 KB to 36 KB."
+  ]
+}

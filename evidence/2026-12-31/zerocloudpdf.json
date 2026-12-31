@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-31",
+  "browser": "Claude desktop app browser on Windows, Chromium 156",
+  "test_file": "upload-test-dummy.pdf",
+  "test_file_bytes": 151751,
+  "tool": "ZeroCloudPDF, Compress PDF",
+  "page": "https://zerocloudpdf.com/compress-pdf",
+  "largest_body_bytes": 100,
+  "file_sent": false,
+  "compress_finished": true,
+  "requests_with_method_post": [
+    {
+      "via": "beacon",
+      "method": "POST",
+      "url": "https://najmi.zerocloudpdf.com/e",
+      "bytes": 81
+    },
+    {
+      "via": "fetch",
+      "method": "POST",
+      "url": "https://www.google-analytics.com/g/collect",
+      "bytes": 0
+    },
+    {
+      "via": "beacon",
+      "method": "POST",
+      "url": "https://najmi.zerocloudpdf.com/e",
+      "bytes": 72
+    },
+    {
+      "via": "fetch",
+      "method": "POST",
+      "url": "https://www.google-analytics.com/g/collect",
+      "bytes": 100
+    }
+  ],
+  "notes": [
+    "The Network list also showed one Cloudflare analytics request, POST /cdn-cgi/rum, made before the file was added.",
+    "The longest web address requested was 720 characters.",
+    "The tool replied that the dummy file was already optimized and gave it back."
+  ]
+}

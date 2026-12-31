@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-31",
+  "browser": "Claude desktop app browser on Windows, Chromium 156",
+  "test_file": "upload-test-dummy.pdf",
+  "test_file_bytes": 151751,
+  "tool": "Smallpdf, Compress PDF",
+  "page": "https://smallpdf.com/compress-pdf",
+  "largest_body_bytes": 151751,
+  "file_sent": true,
+  "compress_finished": false,
+  "requests_with_method_post": [
+    {
+      "via": "xhr",
+      "method": "PUT",
+      "url": "https://smallpdf-production-files.[account id removed].r2.cloudflarestorage.com/[file id removed].pdf",
+      "bytes": 151751
+    },
+    {
+      "via": "fetch",
+      "method": "POST",
+      "url": "https://faro.sst.smallpdf.com/collect",
+      "bytes": 1107
+    },
+    {
+      "via": "fetch",
+      "method": "POST",
+      "url": "https://pluto.smallpdf.com/v2/pluto",
+      "bytes": "484 to 594, six requests"
+    },
+    {
+      "via": "xhr",
+      "method": "POST",
+      "url": "https://h.clarity.ms/collect",
+      "bytes": 329
+    },
+    {
+      "via": "beacon",
+      "method": "POST",
+      "url": "https://bat.bing.net/actionp/0",
+      "bytes": 0
+    },
+    {
+      "via": "fetch",
+      "method": "POST",
+      "url": "https://pagead2.googlesyndication.com/ccm/collect",
+      "bytes": 0
+    },
+    {
+      "via": "fetch",
+      "method": "POST",
+      "url": "https://www.google-analytics.com/g/collect",
+      "bytes": 0
+    }
+  ],
+  "notes": [
+    "Sent as soon as the file was added, before the Compress button was pressed. The test was stopped there."
+  ]
+}

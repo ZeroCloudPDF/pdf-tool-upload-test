@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-31",
+  "browser": "Claude desktop app browser on Windows, Chromium 156",
+  "test_file": "upload-test-dummy.pdf",
+  "test_file_bytes": 151751,
+  "tool": "iLovePDF, Compress PDF",
+  "page": "https://www.ilovepdf.com/compress_pdf",
+  "largest_body_bytes": 151963,
+  "file_sent": true,
+  "compress_finished": false,
+  "requests_with_method_post": [
+    {
+      "via": "xhr",
+      "method": "POST",
+      "url": "https://api42.ilovepdf.com/v1/upload",
+      "bytes": 151963
+    }
+  ],
+  "notes": [
+    "Sent as soon as the file was added, before the Compress button was pressed. The test was stopped there.",
+    "The body is a little bigger than the file because the upload form adds its own fields."
+  ]
+}
