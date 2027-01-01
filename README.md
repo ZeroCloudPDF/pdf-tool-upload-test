@@ -6,7 +6,7 @@ This repo has the method, a small script that counts the bytes for you, and the 
 
 ## Results, 1 January 2027: ten PDF compressors
 
-We compressed the same dummy PDF of 2,857,833 bytes on ten tools and recorded what the browser sent out.
+We compressed the same dummy PDF of 2,857,833 bytes on ten tools and recorded what the browser sent out. The full write-up is on our blog: [We Tested 10 PDF Compressors. 8 Uploaded the File.](https://zerocloudpdf.com/blog-does-your-pdf-tool-upload-your-file)
 
 | Tool | File sent to a server? | Largest request | Server which received the file | Recording |
 |---|---|---|---|---|
