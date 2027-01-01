@@ -1,0 +1,13 @@
+{
+  "date": "2027-01-01",
+  "tool": "ZeroCloudPDF, Compress PDF",
+  "page": "https://zerocloudpdf.com/compress-pdf",
+  "browser": "Chromium 161.0.8219.4, headless on Linux",
+  "note": "A separate run from the HAR file. Every byte leaving the browser was counted by a local proxy, including encryption and headers.",
+  "test_file_bytes": 1440689,
+  "result_bytes": 83878,
+  "bytes_sent_total": 26932,
+  "bytes_sent_after_file_added": 9983,
+  "websockets": 0,
+  "control_test": "The same counter showed 1440689 bytes on a page which does upload the file."
+}
